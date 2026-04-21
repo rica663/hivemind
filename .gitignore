@@ -1,0 +1,27 @@
+﻿# dependencies
+node_modules/
+
+# build outputs
+dist/
+coverage/
+*.tsbuildinfo
+
+# local runtime/state
+.mempalace/
+.swarm/
+.opencode/
+runtime-fire-output/
+fire-output/
+
+# temp/scratch
+scratch/
+tmp*/
+test-bridge-*/
+
+# env
+.env
+.env.local
+
+# editor/system
+.DS_Store
+Thumbs.db
